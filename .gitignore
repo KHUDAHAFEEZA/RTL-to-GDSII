@@ -1,0 +1,30 @@
+# PDK files (licensed, don't publish)
+req/
+post/fast_vdd1v0_basicCells.v
+post/slow_vdd1v0_basiccells.v
+*.tch
+*.lef
+*.lib
+*.capTbl
+
+# Simulation scratch
+**/INCA_libs/
+**/waves.shm/
+*.key
+*.err
+*.diag
+
+# Synthesis / PnR databases and scratch
+synthesis/fv/
+Physical_des/placeOpt/
+Physical_des/postCTSopt/
+Physical_des/run1/
+Physical_des/work/
+Physical_des/rc_model.bin
+Physical_des/*.pp
+*.old
+
+# Logs
+*.log
+*.logv
+*.cmd
